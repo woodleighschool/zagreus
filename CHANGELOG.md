@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.11](https://github.com/woodleighschool/zagreus/compare/v0.1.10...v0.1.11) (2026-12-23)
+
+
+### Bug Fixes
+
+* **go:** update module github.com/mattn/go-runewidth (v0.0.33 → v0.0.34) ([#99](https://github.com/woodleighschool/zagreus/issues/99)) ([b179201](https://github.com/woodleighschool/zagreus/commit/b1792015a4105c0bcd4203f865452f304a9f5470))
+
 ## [0.1.10](https://github.com/woodleighschool/zagreus/compare/v0.1.9...v0.1.10) (2026-12-15)
 
 
